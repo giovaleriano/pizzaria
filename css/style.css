@@ -1,0 +1,447 @@
+/* --- Definição de Variáveis (Consolidada) --- */
+:root {
+    /* --- Variáveis do Bloco 1 (Reservas) --- */
+    --primary-color: #790e0c;
+    --secondary-color: #1e1e1e;
+    --background-color: #f8f9fa; /* Fundo secundário */
+    
+    --form-field-bg: #8ba94c;
+    --form-text-color: #ffffff;
+    --button-green: #6c8a3c;
+    --footer-bg: var(--primary-color);
+    
+    --font-primary: "Playfair Display", serif;
+    --font-secondary: "Roboto", sans-serif;
+    
+    --brand-red: #9E2A2B;
+    --brand-green: #3A5A40;
+    --brand-cream: #e7e7e7; /* COR DO FUNDO SOLICITADA */
+    --brand-gold: #D4AF37;
+    --brand-dark-text: var(--secondary-color);
+
+    /* --- Variáveis do Bloco 2 (Cardápio/Novo) --- */
+    /* Ajustado --bg-creme para usar a cor solicitada #e7e7e7 para consistência */
+    --bg-creme: #e7e7e7; 
+    --red-brick: #B22222;
+    --orange-dessert: #B22222;
+    --orange-drink: #B22222;
+    --green-olive: #738F3A;
+    --green-dark: #3A4F15;
+    --red-footer: #B22222;
+}
+
+
+/* GARANTE QUE O TEXTO FIQUE BRANCO AO PASSAR O MOUSE */
+.btn-tab:hover {
+    color: white !important;
+    opacity: 0.9;
+}
+
+
+
+/* --- Estilos Gerais (Body e Tipografia) --- */
+body {
+    font-family: 'Roboto', sans-serif; /* Unificado */
+    background-color: var(--brand-cream); /* Forçando a cor #e7e7e7 */
+    color: #333; /* Cor base de texto unificada */
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Tipografia Especial */
+.cinzel-font, .navbar-brand {
+    font-family: 'Cinzel', serif;
+}
+
+/* Estilos de Títulos do Bloco 2 (Prioridade Visual) */
+.section-title {
+    font-family: 'Cinzel', serif;
+    color: var(--green-dark);
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Estilo específico para H1 dentro de section-title (Do Bloco 1) */
+.section-title h1 {
+    font-family: var(--font-primary);
+    font-weight: 700;
+    color: var(--secondary-color);
+    letter-spacing: 2px;
+}
+
+.title-font {
+    font-family: var(--font-primary);
+    letter-spacing: 1px;
+}
+
+/* --- Cores de Fundo e Texto Utilitárias --- */
+.bg-cream { background-color: var(--brand-cream) !important; }
+.bg-brand-red { background-color: var(--brand-red) !important; }
+.bg-brand-green { background-color: var(--brand-green) !important; }
+.bg-dark-green { background-color: #263c2a !important; }
+
+.red-box { background-color: var(--red-brick); }
+.green-box { background-color: var(--green-olive); }
+
+.text-dark-green { color: var(--green-dark) !important; font-weight: bold; }
+.text-brand-gold { color: #8c7335 !important; }
+.text-gold { color: var(--brand-gold) !important; }
+
+.green-text {
+    color: var(--green-dark);
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.small-text { font-size: 0.9rem; color: #555; }
+.green-price li, .green-price p { color: var(--green-olive); font-weight: bold; }
+
+
+/* --- Navbar (Consolidada) --- */
+.navbar {
+    padding: 1rem 0;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+/* Estilo específico da Navbar do Bloco 2 (Main) */
+.main-navbar {
+    background-color: var(--bg-creme);
+    border-bottom: 3px solid var(--green-dark);
+    padding: 10px 0;
+}
+
+.logo-img {
+    height: 80px; /* Mantida a altura maior do Bloco 2 */
+}
+
+/* Links da Navbar - Unificados priorizando o estilo do Bloco 2 */
+.nav-link {
+    color: var(--green-dark) !important;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin-left: 20px;
+    font-family: var(--font-secondary);
+    letter-spacing: 1px;
+    padding-bottom: 0.5rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--red-brick) !important;
+}
+
+/* Active Link Navbar */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.active-link {
+    color: var(--primary-color) !important;
+    border-bottom: 2px solid var(--primary-color) !important;
+}
+
+/* --- Correção dos Botões do Cardápio (Abas) --- */
+
+/* Força a cor verde (#3A5A40) quando o botão estiver ATIVO (selecionado) */
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: #3A5A40 !important; /* Cor solicitada */
+    color: white !important;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Mantém a sombra */
+    border: none;
+}
+
+/* Remove a borda azul padrão do foco */
+.nav-link:focus, .nav-link:active {
+    outline: none;
+    box-shadow: none;
+}
+
+.navbar-toggler { border-color: rgba(0, 0, 0, 0.1); }
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+/* --- Seções e Layout --- */
+.section-padding { padding: 60px 0; }
+.h-100-section { min-height: 100%; }
+
+.border-img { border: 5px solid #fff; }
+.image-wrapper-rounded img { border-radius: 15px; }
+
+/* Linha vertical divisória no cardápio (desktop) */
+@media (min-width: 768px) {
+    .border-end-custom {
+        border-right: 2px solid var(--green-olive);
+    }
+}
+
+/* --- Carousel / Placeholder (Bloco 1) --- */
+.carousel-placeholder { align-items: center; }
+
+.image-placeholder {
+    background-color: #cceeff;
+    border: 1px solid #ddd;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.image-placeholder::before {
+    content: "";
+    display: block;
+    height: 30%;
+    background-color: #6c8a3c;
+}
+
+.arrow-col i {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+@media (max-width: 576px) {
+    .arrow-col { display: none !important; }
+}
+
+/* --- Descrição --- */
+.description-section p {
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: var(--secondary-color);
+    text-align: justify;
+}
+@media (max-width: 768px) {
+    .description-section p { text-align: center; }
+}
+
+
+/* --- Elementos do Cardápio (Bloco 2) --- */
+.btn-tab {
+    border-radius: 0;
+    color: white !important;
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    padding: 15px;
+    border: none;
+    transition: opacity 0.3s;
+}
+.btn-tab:hover { opacity: 0.8; }
+
+.btn-pizza { background-color: var(--red-brick); }
+.btn-sobremesa { background-color: var(--orange-dessert); }
+.btn-bebida { background-color: var(--orange-drink); }
+
+.menu-card {
+    border: none;
+    background-color: #f8f8f8;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+/* --- Formulário de Reservas (Estilo 1 - Clássico) --- */
+.chef-form-img { max-width: 250px; height: auto; }
+.form-field-label { display: none; }
+
+.form-field {
+    background-color: var(--form-field-bg);
+    color: var(--form-text-color);
+    border: none;
+    border-radius: 25px;
+    height: 50px;
+    padding: 1rem 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+    font-size: 1rem;
+    transition: box-shadow 0.2s;
+}
+
+.form-field:focus {
+    color: var(--form-text-color);
+    background-color: var(--form-field-bg);
+    border-color: #6c8a3c;
+    box-shadow: 0 0 0 0.25rem rgba(108, 138, 60, 0.5);
+}
+
+.form-field::placeholder { color: var(--form-text-color); opacity: 1; }
+.form-field[type="date"], .form-field[type="time"], .form-select { color: var(--form-text-color); }
+.form-select option { color: var(--secondary-color); background-color: white; }
+.form-field[type="number"]::-webkit-inner-spin-button, 
+.form-field[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+
+#inputObservations { height: 120px; padding-top: 1rem; resize: none; }
+
+.btn-reservation-submit {
+    background-color: var(--button-green);
+    border-color: var(--button-green);
+    color: white;
+    font-weight: 700;
+    padding: 10px 60px;
+    border-radius: 25px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s;
+}
+.btn-reservation-submit:hover { background-color: #5d7433; border-color: #5d7433; }
+.btn-reservation {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+    font-weight: 700;
+    padding: 10px 40px;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+.btn-reservation:hover { background-color: #a01311; border-color: #a01311; }
+
+
+/* --- Formulário de Reservas (Estilo 2 - Novo/Pílula) --- */
+.custom-input {
+    background-color: #9CB550;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 25px;
+    color: white;
+    font-weight: bold;
+    font-family: 'Cinzel', serif;
+}
+.custom-input::placeholder { color: white; opacity: 1; text-transform: uppercase; }
+.custom-input:focus {
+    background-color: #8da545;
+    color: white;
+    box-shadow: none;
+    outline: 2px solid var(--green-dark);
+}
+
+.btn-reserve {
+    background-color: var(--green-dark);
+    color: white;
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    padding: 10px 50px;
+    border-radius: 50px;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+.btn-reserve:hover { background-color: #2a3a10; color: white; }
+
+
+/* --- Ícones e Cards Diversos --- */
+.border-green-rounded {
+    border: 2px solid var(--brand-green);
+    border-radius: 30px;
+    background-color: #E6E1D3;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.icon-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+
+/* --- Rodapé (Consolidado) --- */
+.footer-bg { background-color: var(--footer-bg); }
+
+.main-footer {
+    background-color: var(--red-footer);
+    border-top: 5px solid var(--green-dark);
+}
+
+.footer-mascot-bg {
+    background-color: #d2b48c;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    border: 3px solid #333;
+}
+
+.btn-dark-green {
+    background-color: var(--green-dark);
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.btn-dark-green:hover { background-color: #2a3a10; color: white; }
+
+.social-circle {
+    background-color: var(--green-dark);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: transform 0.2s;
+}
+.social-circle:hover { background-color: #fff; color: var(--green-dark); transform: scale(1.1); }
+
+/* Estilos legados de Footer (Bloco 1) */
+.chef-img { width: 100px; height: auto; flex-shrink: 0; }
+.footer-text p { margin: 0 !important; font-size: 0.85rem; line-height: 1.2; }
+.contact-info p { font-size: 0.9rem; line-height: 1.2; }
+
+.footer-cta { position: relative; padding-top: 15px; }
+.footer-cta::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 15%; right: 15%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-cta-btn {
+    color: white;
+    font-weight: 700;
+    padding: 5px 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+    background-color: transparent;
+    transition: background-color 0.3s;
+}
+.footer-cta-btn:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+.btn-footer-green {
+    background-color: #1f3a1e;
+    color: #ffffff;
+    border: none;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.btn-footer-green:hover { background-color: #2c522b; color: var(--brand-gold); transform: scale(1.05); }
+
+.social-icon-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #1f3a1e;
+    color: white;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: background-color 0.3s, transform 0.3s;
+}
+.social-icon-circle:hover { background-color: var(--brand-gold); color: #1f3a1e; transform: translateY(-3px); }
+
+.footer-img-container { max-width: 250px; }
+footer .fas { width: 25px; text-align: center; }

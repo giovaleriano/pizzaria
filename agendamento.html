@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Basilico - Pizzeria Tradizionale</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+ <body>
+
+    <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-cream">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="img/LOGOCERTA.png" width="100" height="100" alt="Don Basilico" height="60" class="d-inline-block align-text-top">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav text-uppercase fw-bold">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Conheça-nos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cardapio.html">Cardápio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active-link" href="reservas.html">Reservas</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="conheca-nos" class="container-fluid p-0">
+        <div class="text-center py-4 bg-cream">
+            <h1 class="display-4 title-font text-dark-green">RESERVAS</h1>
+        </div>
+
+        <hr style="background-color: #3A5A40; height: 2px; border: none; opacity: 1; margin: 0;">
+
+        <br>
+
+    <main class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-8 text-center">
+            <img
+                src="img/chefe2.png"
+                alt="Chef Pizzaiolo Saudando"
+                class="chef-form-img"
+            />
+        </div>
+
+        <div class="col-12 col-lg-8">
+            <form class="reservation-form">
+                <div class="mb-3">
+                    <label for="inputName" class="form-label form-field-label"
+                        >NOME:</label
+                    >
+                    <input
+                        type="text"
+                        class="form-control form-field"
+                        id="inputName"
+                        required
+                    />
+                </div>
+
+                <div class="mb-3">
+                    <label for="inputEmail" class="form-label form-field-label"
+                        >EMAIL:</label
+                    >
+                    <input
+                        type="email"
+                        class="form-control form-field"
+                        id="inputEmail"
+                        required
+                    />
+                </div>
+
+                <div class="row mb-3 g-3">
+                    <div class="col-12 col-sm-6">
+                        <label for="inputPhone" class="form-label form-field-label"
+                            >TELEFONE:</label
+                        >
+                        <input
+                            type="tel"
+                            class="form-control form-field"
+                            id="inputPhone"
+                            required
+                        />
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <label for="inputDate" class="form-label form-field-label"
+                            >DATA:</label
+                        >
+                        <input
+                            type="date"
+                            class="form-control form-field"
+                            id="inputDate"
+                            required
+                        />
+                    </div>
+                </div>
+
+                <div class="row mb-3 g-3">
+                    <div class="col-12 col-sm-4">
+                        <label for="inputTime" class="form-label form-field-label"
+                            >HORÁRIO:</label
+                        >
+                        <input
+                            type="time"
+                            class="form-control form-field"
+                            id="inputTime"
+                            required
+                        />
+                    </div>
+                    <div class="col-12 col-sm-4">
+                        <label for="inputQuantity" class="form-label form-field-label"
+                            >QUANT.:</label
+                        >
+                        <input
+                            type="number"
+                            class="form-control form-field"
+                            id="inputQuantity"
+                            min="1"
+                            required
+                        />
+                    </div>
+                    <div class="col-12 col-sm-4">
+                        <label for="inputType" class="form-label form-field-label"
+                            >TIPO:</label
+                        >
+                        <select class="form-select form-field" id="inputType" required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option value="mesa">Mesa</option>
+                            <option value="evento">Evento</option>
+                            <option value="data">Data Comemorativa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label for="inputObservations" class="form-label form-field-label"
+                        >OBSERVAÇÕES:</label
+                    >
+                    <textarea
+                        class="form-control form-field"
+                        id="inputObservations"
+                        rows="3"
+                    ></textarea>
+                </div>
+
+                <div class="text-center mt-5">
+                    <button
+                        type="submit"
+                        class="btn btn-success btn-lg btn-reservation-submit"
+                    >
+                        RESERVAR
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+
+    <footer class="bg-brand-red text-white py-5 border-top border-3 border-gold">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-lg-3 text-center mb-4 mb-lg-0">
+                <div class="footer-img-container mx-auto">
+                    <img src="img/chefe7.png" alt="Chef Don Basilico" class="img-fluid rounded-circle border border-warning">
+                </div>
+            </div>
+
+            <div class="col-lg-5 text-center mb-4 mb-lg-0 px-lg-4">
+                <h5 class="title-font mb-2 text-uppercase small fw-bold">A arte da verdadeira pizza italiana em um ambiente sofisticado. Receitas de família, ingredientes premium e paixão pela culinária. Viva a experiência Don Basilico.</h5>
+                <br>
+                <a href="index.html" class="btn btn-footer-green text-uppercase title-font px-5 py-2">
+                    Conheça-nos
+                </a>
+            </div>
+
+            <div class="col-lg-4 text-center text-lg-start ps-lg-5">
+                
+                <div class="d-flex align-items-center justify-content-center justify-content-lg-start mb-3">
+                    <i class="fas fa-home fa-lg me-3"></i>
+                    <span class="text-uppercase fw-bold small">Rua 0, 000 - P. Pio, Divinópolis-MG</span>
+                </div>
+                
+                <div class="d-flex align-items-center justify-content-center justify-content-lg-start mb-4">
+                    <i class="fas fa-phone fa-lg me-3"></i>
+                    <span class="fw-bold fs-5">(37) 99999-9999</span>
+                </div>
+
+                <div class="d-flex justify-content-center justify-content-lg-start gap-3">
+                    <a href="https://web.whatsapp.com/" class="social-icon-circle">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" class="social-icon-circle">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://workspace.google.com/intl/pt-BR/gmail/" class="social-icon-circle">
+                        <i class="far fa-envelope"></i>
+                    </a>
+                    <a href="https://www.waze.com/pt-BR/live-map/" class="social-icon-circle">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
